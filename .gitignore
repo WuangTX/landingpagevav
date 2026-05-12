@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+*.py
+*.pdf
+# Ignore temp files in root only
+/*.jpg
+/*.jpeg
